@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.8.34408.163
@@ -28,6 +28,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{F43D40C8-117E-40BD-8191-4AB92AAEA5DA}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prototype.Lord.Infrastructure.Identity", "src\Infrastructure\Prototype.Lord.Infrastructure.Identity\Prototype.Lord.Infrastructure.Identity.csproj", "{4E779AD1-9602-4328-BF10-C28F54A49698}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prototype.Lord.Application.Tests", "tests\Prototype.Lord.Application.Tests\Prototype.Lord.Application.Tests.csproj", "{CF97A988-36A4-4817-82D9-3891303A77F5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -59,6 +61,10 @@ Global
 		{4E779AD1-9602-4328-BF10-C28F54A49698}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4E779AD1-9602-4328-BF10-C28F54A49698}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E779AD1-9602-4328-BF10-C28F54A49698}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF97A988-36A4-4817-82D9-3891303A77F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF97A988-36A4-4817-82D9-3891303A77F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF97A988-36A4-4817-82D9-3891303A77F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF97A988-36A4-4817-82D9-3891303A77F5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -75,6 +81,7 @@ Global
 		{A52DBFEB-E304-4A3A-AF08-0617487144A3} = {4EC440D4-7B63-4C1A-882C-CBBD377F2CD0}
 		{F43D40C8-117E-40BD-8191-4AB92AAEA5DA} = {4EC440D4-7B63-4C1A-882C-CBBD377F2CD0}
 		{4E779AD1-9602-4328-BF10-C28F54A49698} = {5499971F-5420-42B5-AAB2-4DD39F974581}
+		{CF97A988-36A4-4817-82D9-3891303A77F5} = {4EC440D4-7B63-4C1A-882C-CBBD377F2CD0}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {224D3C31-78EA-4A1F-BCE8-8C88AB5B5863}
